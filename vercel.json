@@ -1,0 +1,14 @@
+{
+  "redirects": [
+    {
+      "source": "/",
+      "destination": "https://lcwebdesigner.github.io/luswa-portfolio/",
+      "permanent": true
+    },
+    {
+      "source": "/:path((?!google).*)",
+      "destination": "https://lcwebdesigner.github.io/luswa-portfolio/:path",
+      "permanent": true
+    }
+  ]
+}
