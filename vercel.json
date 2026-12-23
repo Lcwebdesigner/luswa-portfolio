@@ -2,12 +2,12 @@
   "redirects": [
     {
       "source": "/",
-      "destination": "https://lcwebdesigner.github.io/luswa-portfolio/",
+      "destination": "https://luswaclinton.online/",
       "permanent": true
     },
     {
       "source": "/:path((?!google).*)",
-      "destination": "https://lcwebdesigner.github.io/luswa-portfolio/:path",
+      "destination": "https://luswaclinton.online/:path",
       "permanent": true
     }
   ]

@@ -70,13 +70,6 @@ window.PORTFOLIO_RESOURCES = {
   ],
   teachers: [
     {
-      title: "Topic 1 Teachers’ Notes",
-      description: "Detailed explanatory notes for teaching Introduction to Computer Programming.",
-      type: "Teachers’ notes",
-      file: "resources/notes/topic-01-introduction-to-programming.pdf",
-      drive: ""
-    },
-    {
       title: "Topic 1 Lesson Plan",
       description: "Suggested topic coverage across three two-hour sessions (six contact hours).",
       type: "Lesson plan",
