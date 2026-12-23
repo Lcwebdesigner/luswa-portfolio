@@ -50,21 +50,21 @@ window.PORTFOLIO_RESOURCES = {
       title: "Topic 1: Topic Lesson Plan",
       description: "A six-hour topic delivery plan showing the sequence of sub-topics, learning outcomes, teaching methods, resources, assessment evidence and suggested timing.",
       type: "Topic lesson plan",
-      file: "resources/notes/topic-01-introduction-to-programming.pdf",
+      file: "resources/notes/topic-01-lesson-plan.pdf",
       drive: ""
     },
     {
       title: "Topic 1: Detailed Session Plans",
       description: "Three suggested two-hour session plans with specific outcomes, trainer activities, learner activities, methods, resources, assessment and follow-up work.",
       type: "Session plans",
-      file: "resources/notes/topic-01-introduction-to-programming.pdf",
+      file: "resources/notes/topic-01-session-plans.pdf",
       drive: ""
     },
     {
       title: "Topic 1: Learning Outcomes & Delivery Plan",
       description: "A reviewable outline of topic competencies, key vocabulary, learning sequence and evidence that can be used to check learner progress.",
       type: "Learning plan",
-      file: "resources/notes/topic-01-introduction-to-programming.pdf",
+      file: "resources/notes/topic-01-learning-outcomes-delivery-plan.pdf",
       drive: ""
     }
   ],
@@ -73,21 +73,21 @@ window.PORTFOLIO_RESOURCES = {
       title: "Topic 1 Lesson Plan",
       description: "Suggested topic coverage across three two-hour sessions (six contact hours).",
       type: "Lesson plan",
-      file: "resources/notes/topic-01-introduction-to-programming.pdf",
+      file: "resources/notes/topic-01-lesson-plan.pdf",
       drive: ""
     },
     {
       title: "Topic 1 Session Plans",
       description: "Three detailed session plans with learning outcomes, activities, resources and assessment evidence.",
       type: "Session plans",
-      file: "resources/notes/topic-01-introduction-to-programming.pdf",
+      file: "resources/notes/topic-01-session-plans.pdf",
       drive: ""
     },
     {
       title: "Topic 1 Exercises and Assessment",
       description: "Class exercises, topic quiz, assignment questions and suggested marking guidance.",
       type: "Assessment resources",
-      file: "resources/notes/topic-01-introduction-to-programming.pdf",
+      file: "resources/notes/topic-01-exercises-and-assessment.pdf",
       drive: ""
     },
     {
